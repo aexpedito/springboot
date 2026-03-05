@@ -1,0 +1,20 @@
+
+# build do projeto
+$ ./gradlew build
+
+# roda o jar
+$ java -jar build/libs/demo-0.0.1-SNAPSHOT.jar
+
+
+# roda comm bootRun
+$ ./gradlew bootRun
+
+curl -X POST http://localhost:8080/usuarios \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Joao","email":"jaoo@email.com"}'
+
+curl -v -X GET http://localhost:8080/usuarios
+
+curl -v -X GET http://localhost:8080/usuarios/2
+
+curl -v -X DELETE http://localhost:8080/usuarios/2
